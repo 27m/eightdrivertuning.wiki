@@ -5,6 +5,7 @@
 ### Gear Ratios
 
 One of the most crucial parts of a tune are the gear ratios. First, you need to understand how they work. 
+
 I will be simplifying it here:
 
 * Higher # = more torque / acceleration
