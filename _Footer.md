@@ -1,1 +1,1 @@
-a
+These guides are being actively worked on, and meta changes over time, so not all of this will be applicable forever.
