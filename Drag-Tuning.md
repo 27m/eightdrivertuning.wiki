@@ -27,7 +27,7 @@ Here is an example of gear ratios in game (courtesy of GarlicBreadBeans#3334), l
 
 Think of the gears as the wheels being turned.
 
-The reason an exponential curve will give fast acceleration with slightly decreased top speed is because the ratios are more torque based. There are far more torque ratios / higher numbers than there are speed ratios. 
+The reason an exponential curve will give fast acceleration with decreased top speed is because the ratios are more torque based. There are far more torque ratios / higher numbers than there are speed ratios. 
 
 In the middle, we have a balance, where it cascades down pretty evenly. This in theory would give about equal acceleration and top speed.
 
