@@ -22,7 +22,7 @@ Now on the opposite end, if our driver gear has five teeth and our driven gear h
 
 ![image](https://user-images.githubusercontent.com/70358442/147189368-17b9e0a4-cda2-4f56-9bc2-7f706b1c433a.png)
 
-Here is an example of gear ratios in game, let's apply what we know.
+Here is an example of gear ratios in game (courtesy of GarlicBreadBeans#3334), let's apply what we know.
 
 The reason an exponential curve will give fast acceleration with slightly decreased top speed is because the ratios are more torque based. There are far more torque ratios / higher numbers than there are speed ratios. 
 
