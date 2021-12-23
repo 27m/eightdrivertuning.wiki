@@ -30,6 +30,8 @@ In the middle, we have a balance, where it cascades down pretty evenly. This in 
 
 Lastly, we have another exponential curve but opposite. This will give us a high top speed, but it will take much longer to accelerate to that top speed. It's not generally recommended to go lower than 1 on a ratio but it can be done.
 
+**The biggest take away from gear ratios is knowing what the values mean, and remembering to keep tinkering with them. You'll eventually get there!**
+
 ### Differential Ratios
 
 I won't go super in depth here, most of the time you will be fine with chucking acceleration on five, and deceleration to its default value or zero.
