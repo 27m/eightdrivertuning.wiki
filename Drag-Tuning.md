@@ -20,5 +20,12 @@ To visualize, let's talk about gears in general. You have two gears. One has fiv
 
 Now on the opposite end, if our driver gear has five teeth and our driven gear has 25 teeth, then it would take five revolutions of the driver gear to rotate the driven gear once. This makes our ratio 5:1. 
 
-Take this knowledge and apply it in game.
+![image](https://user-images.githubusercontent.com/70358442/147189368-17b9e0a4-cda2-4f56-9bc2-7f706b1c433a.png)
 
+Here is an example of gear ratios in game, let's apply what we know.
+
+The reason an exponential curve will give fast acceleration with slightly decreased top speed is because the ratios are more torque based. There are far more torque ratios / higher numbers than there are speed ratios. 
+
+In the middle, we have a balance, where it cascades down pretty evenly. This in theory would give about equal acceleration and top speed.
+
+Lastly, we have another exponential curve but opposite. This will give us a high top speed, but it will take much longer to accelerate to that top speed. It's not generally recommended to go lower than 1 on a ratio but it can be done.
