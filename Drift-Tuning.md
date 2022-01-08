@@ -75,7 +75,7 @@ So let me continue:
 
 ### My approach
 
-Again, as I said before, upgrade most of the parts for higher performance. Next, what I do is select a grip around 0.6-0.8 usually. I personally drift without TCS. The purpose of having high performance and medium / low-ish grip is so that your car can easily break that traction with its power.
+Again, as I said before, upgrade most of the parts for higher performance. Next, what I do is select a grip around 0.6-0.8 usually. I personally drift without TCS as I find it too stiff with my approach. The purpose of having high performance and medium / low-ish grip is so that your car can easily break that traction with its power.
 
 ### Other approaches
 
