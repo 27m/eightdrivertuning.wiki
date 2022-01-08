@@ -43,7 +43,7 @@ For drifting, you can usually keep differential ratios default. Note for the acc
 
 ## Air Induction & Performance
 
-This is where it starts getting subjective. I will start with my approach
+This is where it starts getting subjective. I will start with my approach.
 
 ### My approach
 
