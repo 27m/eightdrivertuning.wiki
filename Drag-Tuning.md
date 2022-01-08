@@ -37,7 +37,9 @@ Lastly, we have another exponential curve but opposite. This will give us a high
 
 ### Differential Ratios
 
-I won't go super in depth here, most of the time you will be fine with chucking acceleration on five, and deceleration to its default value or zero.
+~~I won't go super in depth here, most of the time you will be fine with chucking acceleration on five, and deceleration to its default value or zero.~~
+
+Update: as of 1/8/22, 0 acceleration seems to be the best for most cars. 
 
 ## Air Induction
 
@@ -71,10 +73,18 @@ If your car is bouncing back and forth or jittering, turn up front and rear damp
 
 I personally like to keep my drag cars low for a lower center of gravity, but as long as you aren't a monster truck or squatted you should be fine.
 
-Camber doesn't really matter for drag, just dont max it out please for the love of god it looks horrendous.  
+Camber is odd, some people have reported that some positive (2+) camber in the front gives them better times, and others just run slight negative, or no camber at all. Just don't max it out please for the love of god it looks horrendous.  
 
 Adjust the offset and make sure your wheels aren't sticking out because if they are I hate you.
 
+## Springs
+
+Springs haven't conclusively proven to do anything, but one approach is stiffer front springs than the rear for launching. For ex: 18000 front, 8000 rear; 19000 front, 9000 rear. I can't 100% say that this helps, but some people have said it does. Test it out.
+
+## Upgrades and Visuals
+
+Cosmetic things like body panels and kits DO add weight to the car. As of 1/8/22, diffusers and splitters do not add any aero advantages, but that may change in the future. If you are going for the fastest possible, keep it minimal. I'm waiting for a response on if panel deletes reduce weight, I will update this once I get a response.
+
 # Conclusion
 
-That's pretty much it, I don't really mess with springs, and upgrades / visuals are cosmetic and completely up to you. Thanks for reading and please star the repository if this helped you.
+That's pretty much it. Thanks for reading and please star the repository if this helped you.
