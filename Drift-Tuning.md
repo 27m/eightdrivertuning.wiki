@@ -2,7 +2,7 @@
 
 ## Ratios
 
-I will be pasting some of what I wrote in [[Drag Tuning|Drag-Tuning]].
+I will be pasting some of what I wrote in [[Drag Tuning|Drag-Tuning]], but most of this is new!
 
 ### Gear Ratios
 
