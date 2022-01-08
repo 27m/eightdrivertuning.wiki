@@ -87,4 +87,4 @@ Cosmetic things like body panels and kits DO add weight to the car. As of 1/8/22
 
 # Conclusion
 
-That's pretty much it. Thanks for reading and please star the repository if this helped you.
+That's pretty much it. Thanks for reading and please star the repository if this helped you. Open an issue if you'd like to contribute or DM me at marshall#4949.
