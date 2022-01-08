@@ -99,7 +99,7 @@ Most people run default springs for drifting, but as evident in this video, slig
 
 ## Upgrades and Visuals
 
-Cosmetic things like body panels and kits DO add weight to the car. As of 1/8/22, diffusers and splitters do not add any aero advantages, but that may change in the future. This doesn't matter much for drifting, but it's something to keep in mind!
+Cosmetic things like body panels and kits DO add weight to the car. As of 1/8/22, diffusers and splitters do not add any aero advantages, but that may change in the future. Bumper / panel deletes do reduce weight and may change the center of gravity of the car. Visuals shouldn't matter too much for drifting, but keep this all in mind!
 
 # Conclusion
 
