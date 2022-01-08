@@ -83,7 +83,7 @@ Springs haven't conclusively proven to do anything, but one approach is stiffer 
 
 ## Upgrades and Visuals
 
-Cosmetic things like body panels and kits DO add weight to the car. As of 1/8/22, diffusers and splitters do not add any aero advantages, but that may change in the future. If you are going for the fastest possible, keep it minimal. I'm waiting for a response on if panel deletes reduce weight, I will update this once I get a response.
+Cosmetic things like body panels and kits DO add weight to the car. As of 1/8/22, diffusers and splitters do not add any aero advantages, but that may change in the future. If you are going for the fastest possible, keep it minimal. Something that may be worth it is doing bumper deletes, as they reduce the weight of the car.
 
 # Conclusion
 
