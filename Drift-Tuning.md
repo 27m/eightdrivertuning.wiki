@@ -95,7 +95,7 @@ Adjust the offset and make sure your wheels aren't sticking out because if they 
 
 [This](https://youtu.be/hGZRairqHNI) video by Engineering Explained gives a breakdown of soft vs stiff springs, and what applications they should be used for.
 
-Most people run default springs for drifting, but as evident in this video, slightly stiff springs may be helpful.
+Most people run default springs for drifting, but as evident in this video, slightly somewhat springs may be helpful.
 
 ## Upgrades and Visuals
 
