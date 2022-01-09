@@ -51,7 +51,7 @@ What I have found best works for me is upgrading most of the parts to their high
 
 A turbocharger is going to add significant horsepower in the form of boost. The way turbochargers work is they apply boost after a certain RPM, allowing the car to accelerate even further.
 
-Your air intake is responsible for supplying fresh air to your intake manifold. TLDR: Cold air intakes can help a little with speed.
+Your air intake is responsible for supplying fresh air to your intake manifold. TLDR: Cold air intakes can help with speed.
 
 The intake manifold takes the air from your intake source and supplies it to the engine. Better intake manifold = more air supplied = more fuel burned = car go faster.
 
