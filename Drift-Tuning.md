@@ -47,7 +47,7 @@ This is where it starts getting subjective. I will start with my approach.
 
 ### My approach
 
-What I have found best works for me is putting most of the stuff to its highest levels, and some to the middle option. I've occasionally kept some options default, but experiment. I'll give a rundown of each part quickly, and how you would adjust.
+What I have found best works for me is upgrading most of the parts to their highest options and some to the middle option. I've occasionally kept some parts stock, but experiment if you are unsure. I'll give a rundown of each part quickly, and how you would adjust your tune with them. 
 
 A turbocharger is going to add significant horsepower in the form of boost. The way turbochargers work is they apply boost after a certain RPM, allowing the car to accelerate even further.
 
