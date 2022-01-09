@@ -57,13 +57,13 @@ The intake manifold takes the air from your intake source and supplies it to the
 
 The flywheel is what provides power from your engine to your transmission. Better flywheel = power delivered more efficiently and more smoothly. In turn, this can make your car feel too fast or too light.
 
-Camshafts put the rocker arms, which open the piston valves, into action. To simplify: better camshaft = more hp / power.
+Camshafts put the rocker arms into motion, which open the piston valves.  To simplify: better camshaft = more hp / power.
 
 Differentials. Limited slip is a design that distributes more power to a wheel than the other depending on which has more traction. This makes it much safer and easier to handle, and will increase traction and control in the event of losing traction / spinning out. Most sports cars come with limited slip and for good reason. Since the power is distributed smartly, it isn't wasted, and offers slight performance boosts sometimes. Open differentials on the other hand, sends more power to the wheel with the least resistance, which can make it much more difficult to control during traction loss. Limited slip is recommended here.
 
 Drivetrain should ALWAYS be RWD, enough said.
 
-I like to keep my brakes stock or street so I can use it as a light handbrake, but it's really preference.
+I like to keep my brakes stock or street so I can use spacebar as a light handbrake, but it's really preference.
 
 An upgraded clutch will shift smoother between gears. This can also increase performance by lessening the time it takes to shift.
 
@@ -83,7 +83,7 @@ Some people use very low grip (0.2-0.4) and turn TCS on.
 
 ## Suspension
 
-If your car is bouncing back and forth or jittering, turn up front and rear damping. Higher damping is generally recommended for drifting, so you have as least bounce / play as possible.
+If your car is bouncing back and forth or jittering, turn up front and rear damping. Higher damping is generally recommended for drifting, so you have as little bounce / play as possible.
 
 I personally like to keep my cars low for a lower center of gravity, but as long as you aren't a monster truck or squatted you should be fine.
 
@@ -95,7 +95,7 @@ Adjust the offset and make sure your wheels aren't sticking out because if they 
 
 [This](https://youtu.be/hGZRairqHNI) video by Engineering Explained gives a breakdown of soft vs stiff springs, and what applications they should be used for.
 
-Most people run default springs for drifting, but as evident in this video, somewhat stiff springs may be helpful.
+Most people run default or near default springs for drifting, but as evident in this video, somewhat stiff springs may be beneficial. 
 
 ## Upgrades and Visuals
 
